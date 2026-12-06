@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "この教科書を引用する場合は、以下の情報を使用してください。"
+type: book
+title: "半導体"
+abstract: "軌道と化学結合からバンド構造、デバイス、設計、製造、産業構造と地政学までを体系的に扱うオープンソース教科書（Shoka 所蔵）。"
+authors:
+  - name: "The Shoka Semiconductors Contributors"
+repository-code: "https://github.com/shoka-org/semiconductor"
+url: "https://shoka-org.github.io/semiconductor/"
+license: CC0-1.0
+keywords:
+  - semiconductors
+  - solid-state physics
+  - semiconductor devices
+  - semiconductor manufacturing
+  - open textbook
+  - open educational resources
